@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Renovate off: this fork only carries branches for upstream PRs to Lumiwealth/lumibot. ai-trader installs lumibot from PyPI, so nothing uses this copy (Pete, 2026-12-08).",
+  "enabled": false
+}
